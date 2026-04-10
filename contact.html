@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AMROTO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AMROTO <span>ZED</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="contact.html" class="cta-btn">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Book Your <span>Session</span></h2>
+        
+        <div class="contact-form">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Your Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="01xxxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label>Interested Package</label>
+                    <select style="width: 100%; padding: 10px; background: black; color: white; border: 1px solid #333;">
+                        <option>The Rookie</option>
+                        <option>The Captain</option>
+                        <option>The MVP</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message (Optional)</label>
+                    <textarea rows="5" placeholder="Tell us about your level or goals..."></textarea>
+                </div>
+                <button type="submit" class="package-btn">Send Request via WhatsApp</button>
+            </form>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <h3>Or contact directly:</h3>
+            <p>📱 +20 100 000 0000</p>
+            <p>📍 ZED Academy Grounds, Egypt</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 AMROTO Training @ ZED Academy.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
